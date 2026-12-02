@@ -1,0 +1,1 @@
+{"status":"Valid","reason":"Signature is ok","isLegacy":false,"attestation":{"version":1,"format":"archive","integrity":"sha256-jRKsCTBdVIFYnShbpnwSxU1wPqDPXdJ/KgF7PBpEf04=","packageName":"com.unity.ai.navigation","packageVersion":"2.0.13","publishingChannel":"unity","entitlementKeys":[],"artifactType":"upmPackage"}}

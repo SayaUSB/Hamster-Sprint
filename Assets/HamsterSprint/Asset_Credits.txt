@@ -1,0 +1,17 @@
+Hamster Sprint — asset credits
+
+Hamster face and carrot emoji graphics by Twitter, Inc. and Twemoji contributors
+https://github.com/jdecked/twemoji
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+The PNG artwork is displayed at different sizes without color or shape edits.
+
+Click audio (click1.ogg) from Kenney's UI Audio set
+https://kenney.nl/assets/ui-audio
+Licensed under CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+The game varies playback pitch for feedback.
+
+Space Grotesk by Florian Karsten and the Space Grotesk Project Authors
+https://github.com/floriankarsten/space-grotesk
+Licensed under SIL Open Font License 1.1. See SpaceGrotesk-OFL.txt.
+
+Hamster ball hero render, arena visuals, and interface composition created for Hamster Sprint.
